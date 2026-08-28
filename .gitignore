@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ruff_cache/
+typings/
+device/wifi_secrets.py
+

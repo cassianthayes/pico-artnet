@@ -1,0 +1,20 @@
+[project]
+name = "pico-artnet"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "micropython-rp2-rpi-pico-w-stubs==1.28.*",
+    "mpremote>=1.27.0",
+    "ruff>=0.15.0",
+    "ty>=0.0.15",
+]
+
+[tool.ty.environment]
+root = ["./device"]
+
+[tool.ruff]
+line-length = 88
+
