@@ -1,4 +1,4 @@
-# Pico W Art-Net to DMX
+# pico-artnet
 
 A deliberately small MicroPython node:
 
